@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lügat. – Destek</title>
+  <meta
+    name="description"
+    content="Lügat. destek sayfası. Sorular, geri bildirimler ve destek talepleri için bizimle iletişime geçin."
+  />
+  <style>
+    :root {
+      --bg-1: #08101f;
+      --bg-2: #0d1730;
+      --card: rgba(16, 24, 45, 0.88);
+      --text: #f4f7fb;
+      --muted: #b7c1d6;
+      --line: rgba(255, 255, 255, 0.08);
+      --accent: #dce7ff;
+      --accent-soft: rgba(220, 231, 255, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI",
+        Roboto, Helvetica, Arial, sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at top, rgba(120, 150, 255, 0.12), transparent 35%),
+        linear-gradient(180deg, var(--bg-1) 0%, var(--bg-2) 100%);
+      line-height: 1.7;
+    }
+
+    .wrap {
+      width: 100%;
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 56px 20px 72px;
+    }
+
+    .hero {
+      text-align: center;
+      margin-bottom: 28px;
+    }
+
+    .brand {
+      font-size: 3rem;
+      font-weight: 700;
+      letter-spacing: -0.04em;
+      margin: 0;
+      color: var(--text);
+      text-shadow: 0 0 30px rgba(255, 255, 255, 0.08);
+    }
+
+    .subtitle {
+      margin: 12px auto 0;
+      max-width: 620px;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      padding: 34px;
+      box-shadow: 0 24px 70px rgba(0, 0, 0, 0.28);
+      backdrop-filter: blur(10px);
+    }
+
+    h2 {
+      margin-top: 0;
+      margin-bottom: 10px;
+      font-size: 1.25rem;
+      letter-spacing: -0.02em;
+      color: var(--accent);
+    }
+
+    p {
+      margin-top: 0;
+      margin-bottom: 16px;
+      color: var(--text);
+    }
+
+    .muted {
+      color: var(--muted);
+    }
+
+    .contact-box {
+      margin-top: 24px;
+      padding: 22px;
+      border-radius: 20px;
+      border: 1px solid var(--line);
+      background: var(--accent-soft);
+    }
+
+    .email-link {
+      display: inline-block;
+      margin-top: 8px;
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--accent);
+      text-decoration: none;
+      word-break: break-word;
+    }
+
+    .email-link:hover {
+      text-decoration: underline;
+    }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+      margin-top: 26px;
+    }
+
+    .info-item {
+      padding: 18px;
+      border-radius: 18px;
+      border: 1px solid var(--line);
+      background: rgba(255, 255, 255, 0.02);
+    }
+
+    .info-item strong {
+      display: block;
+      margin-bottom: 8px;
+      color: var(--accent);
+      font-size: 0.98rem;
+    }
+
+    footer {
+      margin-top: 26px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+
+    @media (max-width: 720px) {
+      .wrap {
+        padding: 32px 14px 44px;
+      }
+
+      .brand {
+        font-size: 2.2rem;
+      }
+
+      .subtitle {
+        font-size: 0.98rem;
+      }
+
+      .card {
+        padding: 22px 18px;
+        border-radius: 22px;
+      }
+
+      .info-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <h1 class="brand">Lügat.</h1>
+      <p class="subtitle">
+        Sorular, geri bildirimler ve destek talepleri için bizimle iletişime geçebilirsiniz.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>destek</h2>
+      <p>
+        Lügat. ile ilgili yaşadığınız bir sorun varsa ya da uygulama hakkında görüşlerinizi
+        paylaşmak istiyorsanız bize e-posta gönderebilirsiniz.
+      </p>
+      <p class="muted">
+        Geri bildirimlerinizi dikkatle inceliyoruz. Uygulamayı daha iyi hale getirmek için
+        her mesaj bizim için değerli.
+      </p>
+
+      <div class="contact-box">
+        <p><strong>iletişim e-postası</strong></p>
+        <a class="email-link" href="mailto:gaye.app.contact@gmail.com">
+          gaye.app.contact@gmail.com
+        </a>
+      </div>
+
+      <div class="info-grid">
+        <div class="info-item">
+          <strong>yardım</strong>
+          Uygulama içindeki bir hata, açılmama sorunu veya beklenmeyen bir davranış için bize yazabilirsiniz.
+        </div>
+        <div class="info-item">
+          <strong>geri bildirim</strong>
+          Yeni özellik önerileri, tasarım görüşleri veya geliştirme fikirleri paylaşabilirsiniz.
+        </div>
+      </div>
+
+      <footer>
+        Lügat. destek sayfası
+      </footer>
+    </section>
+  </main>
+</body>
+</html>
